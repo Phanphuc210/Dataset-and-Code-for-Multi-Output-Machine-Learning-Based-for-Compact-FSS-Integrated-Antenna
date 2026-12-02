@@ -1,0 +1,7 @@
+# Direct dependencies; exact original versions are not documented.
+numpy
+pandas
+tensorflow
+matplotlib
+scikit-learn
+notebook
